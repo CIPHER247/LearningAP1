@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+ <div class="row">
+    <div class="column" ></div>
+    <div class="column" id="col">
+        <!-- <h1>VIEW USER</h1> -->
+    </div>
+ </div>
+    
+    </div>
+
+    <script>
+      users = [
+        {
+          id: "1",
+          email: "michael@gmail.com",
+          username: "MikKy",
+          location: "Abraka",
+        },
+
+        {
+          id: "2",
+          email: "Milly@gmail.com",
+          username: "MissChubby",
+          location: "UK",
+          photo: "img/a.jpg",
+        },
+
+        {
+          id: "3",
+          email: "Sandra@gmail.com",
+          username: "MissSandra",
+          location: "United States",
+          photo: "img/b.jpg",
+        },
+
+        {
+          id: "4",
+          email: "Ava@gmail.com",
+          username: "AvaSilver",
+          location: "Mexico",
+          photo: "img/c.jpg",
+        },
+
+        {
+          id: "4",
+          email: "Jolly@gmail.com",
+          username: "JollyMiller",
+          location: "korea",
+          photo: "img/d.jpg",
+        },
+      ];
+
+      users.forEach(user=> {
+        const column=document.getElementById("col");
+        const card = document.createElement("div");
+        card.className="card";
+
+
+        card.innerHTML=`<h2>${user.email}</h2>
+                       <img src=${user.photo}>
+                       <h3>${user.location}</h3>
+        `;
+
+        column.appendChild(card);
+    
+      });
+    </script>
+  </body>
+</html>
